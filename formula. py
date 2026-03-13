@@ -1,9 +1,0 @@
-import numpy as np
-
-def calculate_entropy(logprobs):
-    """
-    BASELINE FORMULA: Standard Shannon Entropy.
-    Formula: H(X) = - sum( p * log(p) )
-    """
-    probabilities = np.exp(logprobs)
-    return -np.sum(probabilities * logprobs)
